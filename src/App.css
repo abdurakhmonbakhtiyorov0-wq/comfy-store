@@ -1,0 +1,131 @@
+.active {
+  background-color: #021931;
+  color: #c7c9d1;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+img {
+  object-fit: cover;
+}
+.box {
+  transition: all 0.3s ease;
+}
+.exact-checkbox {
+  appearance: none; /* Убираем стандартный вид браузера */
+  -webkit-appearance: none;
+
+  width: 28px; /* Примерный размер, как на фото */
+  height: 28px;
+
+  border: 1px solid #3b82f6; /* Точный цвет обводки (primary-CONTENT0) */
+  background-color: transparent; /* Фон внутри прозрачный */
+
+  /* Форма squircle/округлый прямоугольник */
+  border-radius: 11px; /* Большое скругление */
+
+  cursor: pointer;
+  outline: none; /* Убираем черную обводку при фокусе */
+
+  /* Эффект при наведении (опционально, для удобства) */
+  transition: all 0.2s ease;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Стили для включенного состояния (добавим для полноты) */
+.exact-checkbox:checked {
+  background-color: #3b82f6; /* Заливка синим */
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M20.285 2l-11.285 11.567-5.286-5.011-3.714 3.716 9 8.728 15-15.285z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 14px;
+}
+.select-primary {
+  --tw-border-opacity: 1;
+  border-color: #463aa1;
+}
+select {
+  display: inline-flex;
+
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: white;
+  padding-left: 1rem;
+  padding-right: 2.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  line-height: 2;
+  border-width: 1px;
+  border-color: hsl(var(--bc) / var(--tw-border-opacity)) !important;
+  --tw-border-opacity: 0;
+  --tw-bg-opacity: 1;
+  background-color: hsl(var(--b1) / var(--tw-bg-opacity)) !important;
+  font-weight: 600;
+  border-radius: var(--rounded-btn, 0.5rem);
+  background-image:
+    linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position:
+    calc(100% - 20px) calc(1px + 50%),
+    calc(100% - 16px) calc(1px + 50%);
+  background-size:
+    4px 4px,
+    4px 4px;
+  background-repeat: no-repeat;
+}
+select:focus {
+  outline: 2px solid rgb(213, 212, 212) !important;
+}
+input:focus {
+  outline: 2px solid rgb(213, 212, 212) !important;
+}
+.btn {
+  transition: all 0.1s ease-out;
+  scale: 1;
+}
+.btn:active {
+  transform: scale(0.950777);
+}
+.sel-blue:focus {
+  outline: 2px solid #463aa1 !important;
+}
+
+.Toastify__toast {
+  border-radius: 8px !important;
+  padding: 16px !important;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+  border: 1px solid #f3f4f6;
+}
+
+/* Цвет текста */
+.Toastify__toast-body {
+  font-family: inherit;
+  color: #4b5563;
+  font-weight: 400;
+}
+
+/* Настройка прогресс-бара */
+.Toastify__progress-bar--success {
+  background: #22c55e !important;
+  height: 4px !important;
+}
+
+.Toastify__close-button {
+  color: #9ca3af;
+  opacity: 1;
+}
+
+.Toastify__close-button:hover {
+  color: #111827;
+}
+
+.Toastify__toast-icon {
+  width: 24px;
+}
